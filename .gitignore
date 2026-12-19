@@ -1,0 +1,5 @@
+data/*.csv
+cache/emb/
+out/
+__pycache__/
+*.pyc
